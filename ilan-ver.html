@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İlan Ver - Günlük İşler</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <header>
+    <img src="img/logo.svg" alt="Günlük İşler logosu" width="48">
+    <h1>Günlük İşler</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="ilanlar.html">İlanlar</a></li>
+        <li><a href="ilan-ver.html" class="aktif">İlan Ver</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Yeni İlan Ver</h2>
+    <form id="ilanFormu">
+      <p>
+        <label for="baslik">İş başlığı</label><br>
+        <input type="text" id="baslik" name="baslik" placeholder="Örn. Nakliye Elemanı" required>
+      </p>
+      <p>
+        <label for="kategori">Kategori</label><br>
+        <select id="kategori" name="kategori">
+          <option value="nakliye">Nakliye</option>
+          <option value="temizlik">Temizlik</option>
+          <option value="hizmet">Hizmet</option>
+          <option value="organizasyon">Organizasyon</option>
+          <option value="diger">Diğer</option>
+        </select>
+      </p>
+      <p>
+        <label for="konum">Konum</label><br>
+        <input type="text" id="konum" name="konum" placeholder="Örn. Çankaya, Ankara" required>
+      </p>
+      <p>
+        <label for="ucret">Ücret (TL/gün)</label><br>
+        <input type="number" id="ucret" name="ucret" min="0" required>
+      </p>
+      <p>
+        Çalışma şekli:
+        <input type="radio" id="tamgun" name="calismaSekli" value="tamgun" checked>
+        <label for="tamgun">Tam gün</label>
+        <input type="radio" id="yarimgun" name="calismaSekli" value="yarimgun">
+        <label for="yarimgun">Yarım gün</label>
+      </p>
+      <p>
+        <label for="tarih">Çalışma tarihi</label><br>
+        <input type="date" id="tarih" name="tarih">
+      </p>
+      <p>
+        <label for="aciklama">Açıklama</label><br>
+        <textarea id="aciklama" name="aciklama" rows="4" placeholder="İş hakkında kısa bilgi"></textarea>
+      </p>
+      <p>
+        <label for="eposta">İletişim e-postası</label><br>
+        <input type="email" id="eposta" name="eposta" required>
+      </p>
+      <button type="submit">İlanı Yayınla</button>
+    </form>
+    <p><em>Not: Form şimdilik gönderildiğinde adres çubuğuna veri ekler. Formun gerçekten ilan listesine eklemesi JavaScript haftalarında yapılacak.</em></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Günlük İşler &middot; BLM2537</p>
+  </footer>
+</body>
+</html>

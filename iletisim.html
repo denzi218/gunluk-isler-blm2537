@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim - Günlük İşler</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <header>
+    <img src="img/logo.svg" alt="Günlük İşler logosu" width="48">
+    <h1>Günlük İşler</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="ilanlar.html">İlanlar</a></li>
+        <li><a href="ilan-ver.html">İlan Ver</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="iletisim-bilgi">
+      <h2>Bize Ulaşın</h2>
+      <p>Sorularınız için aşağıdaki kanallardan bize ulaşabilirsiniz.</p>
+      <ul>
+        <li>E-posta: <a href="mailto:destek@gunlukisler.com.tr">destek@gunlukisler.com.tr</a></li>
+        <li>Telefon: <a href="tel:+903120000000">0312 000 00 00</a></li>
+      </ul>
+    </section>
+
+    <section id="geri-bildirim">
+      <h2>Geri Bildirim Formu</h2>
+      <form id="iletisimFormu">
+        <p>
+          <label for="adsoyad">Ad Soyad</label><br>
+          <input type="text" id="adsoyad" name="adsoyad" required>
+        </p>
+        <p>
+          <label for="iletisimEposta">E-posta</label><br>
+          <input type="email" id="iletisimEposta" name="iletisimEposta" required>
+        </p>
+        <p>
+          <label for="mesaj">Mesajınız</label><br>
+          <textarea id="mesaj" name="mesaj" rows="4" required></textarea>
+        </p>
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Günlük İşler &middot; BLM2537</p>
+  </footer>
+</body>
+</html>
