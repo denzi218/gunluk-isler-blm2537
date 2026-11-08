@@ -9,6 +9,7 @@
   --zemin: #F2F4F7;
   --metin: #1F2937;
   --kenar: #D0D5DD;
+  --acik-yesil: #dcfce7;
 }
 
 body {
@@ -50,6 +51,7 @@ a:hover {
 }
 
 footer {
+  padding: 16px 24px;
   text-align: center;
   font-size: 0.9rem;
 }
@@ -110,6 +112,14 @@ main.kartlar {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
+.kart:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.ozellik-listesi li {
+  margin-bottom: 6px;
+}
+
 /* ---------- Tablo ---------- */
 table {
   width: 100%;
@@ -137,11 +147,24 @@ tbody tr:nth-child(even) {
   background-color: var(--zemin);
 }
 
+tbody tr:hover {
+  background-color: var(--acik-yesil);
+}
+
 .tablo-kutu {
   overflow-x: auto;
 }
 
+.kaydir-ipucu {
+  display: none;
+  font-size: 0.85rem;
+}
+
 /* ---------- Form ---------- */
+label {
+  font-weight: bold;
+}
+
 input, select, textarea {
   width: 100%;
   max-width: 400px;
@@ -195,5 +218,18 @@ button:hover {
 
   main.kartlar {
     margin: 12px;
+  }
+
+  th, td {
+    padding: 8px 6px;
+    font-size: 0.85rem;
+  }
+
+  .kaydir-ipucu {
+    display: block;
+  }
+
+  button {
+    width: 100%;
   }
 }

@@ -24,3 +24,7 @@ Sunucu veya veritabanı gerekmez; sadece HTML, CSS ve (ileride) JavaScript ile �
 - HTML5 (semantik etiketler)
 - CSS3 (Flexbox, Grid, medya sorguları ile mobil uyum)
 - JavaScript (ileriki haftalarda eklenecek: form doğrulama, localStorage ile ilan ekleme/silme/güncelleme)
+
+## Haftalık değişiklikler
+
+- **Hafta 3:** İlan tablosunda satır üzerine gelince renk değişimi (`tbody tr:hover`), tabloya 3 yeni örnek ilan, telefon görünümünde (600px altı) daha küçük tablo yazısı ve "yana kaydırın" ipucu, form etiketlerinin kalın yapılması, kartlarda hover gölgesi, telefonda tam genişlik gönder düğmesi.
