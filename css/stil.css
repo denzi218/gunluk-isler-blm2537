@@ -196,6 +196,32 @@ button:hover {
   background-color: var(--ana-renk);
 }
 
+/* ---------- Günün ilanı, sayaç, gizli bölüm ---------- */
+#gunun-ilani,
+.sayac-kutu {
+  padding: 16px;
+  margin-bottom: 20px;
+  border: 1px solid var(--kenar);
+  border-radius: 12px;
+}
+
+#gunun-ilani h3,
+.sayac-kutu h3 {
+  margin-top: 0;
+}
+
+#kisi {
+  display: inline-block;
+  width: 40px;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.gizli {
+  display: none;
+}
+
 /* ---------- Telefon görünümü ---------- */
 @media (max-width: 600px) {
   header {
@@ -229,7 +255,40 @@ button:hover {
     display: block;
   }
 
-  button {
+  form button {
     width: 100%;
   }
+}
+
+/* ---------- Karanlık mod ---------- */
+body.karanlik {
+  --zemin: #0f1f17;
+  --metin: #e5e7eb;
+  --kenar: #2f4a3a;
+  --baglanti-renk: #4ade80;
+  --acik-yesil: #1c4a30;
+}
+
+body.karanlik main,
+body.karanlik .kart {
+  background-color: #16291f;
+}
+
+body.karanlik main.kartlar {
+  background-color: transparent;
+}
+
+body.karanlik header {
+  background-color: #0a1510;
+}
+
+body.karanlik h2 {
+  color: #86efac;
+}
+
+body.karanlik input,
+body.karanlik select,
+body.karanlik textarea {
+  background-color: #0f1f17;
+  color: var(--metin);
 }
