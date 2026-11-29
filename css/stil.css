@@ -210,7 +210,8 @@ button:hover {
   margin-top: 0;
 }
 
-#kisi {
+#kisi,
+#gun {
   display: inline-block;
   width: 40px;
   text-align: center;
@@ -220,6 +221,16 @@ button:hover {
 
 .gizli {
   display: none;
+}
+
+#gunun-ilani.basvuruldu {
+  border-color: var(--vurgu-renk);
+  background-color: var(--acik-yesil);
+}
+
+#kisiUyari {
+  color: #b91c1c;
+  font-size: 0.9rem;
 }
 
 /* ---------- Telefon görünümü ---------- */
@@ -291,4 +302,8 @@ body.karanlik select,
 body.karanlik textarea {
   background-color: #0f1f17;
   color: var(--metin);
+}
+
+body.karanlik #kisiUyari {
+  color: #f87171;
 }

@@ -9,12 +9,12 @@ BLM2537 Ağ Tabanlı Programlamaya Giriş dönem projesi. Günlük ve kısa sür
 3. `index.html` dosyasını açın, sağ alttaki **Go Live** düğmesine basın
 4. Tarayıcıda `http://127.0.0.1:5500/index.html` açılır
 
-Sunucu veya veritabanı gerekmez; sadece HTML, CSS ve (ileride) JavaScript ile çalışır.
+Sunucu veya veritabanı gerekmez; HTML, CSS ve JavaScript ile çalışır.
 
 ## Sayfalar
 
 - `index.html` — Ana sayfa
-- `ilanlar.html` — İlan listesi (tablo) ve günün ilanı
+- `ilanlar.html` — İlan listesi (tablo), günün ilanı ve kazanç hesaplama
 - `ilan-ver.html` — İlan verme formu ve kişi sayacı
 - `hakkimizda.html` — Hakkımızda
 - `iletisim.html` — İletişim
@@ -22,17 +22,18 @@ Sunucu veya veritabanı gerekmez; sadece HTML, CSS ve (ileride) JavaScript ile �
 ## JavaScript dosyaları
 
 - `js/uygulama.js` — Karanlık mod düğmesi (5 sayfada ortak)
-- `js/ilanlar.js` — Günün ilanı için favori düğmesi
-- `js/ilan-ver.js` — "Kaç kişi aranıyor?" sayacı (artır, azalt, sıfırla)
+- `js/ilanlar.js` — Günün ilanı: favori, başvur ve kazanç hesaplama
+- `js/ilan-ver.js` — "Kaç kişi aranıyor?" sayacı (1 ile 10 arası, uyarı mesajlı)
 - `js/hakkimizda.js` — "Nasıl çalışır?" bölümünü göster / gizle
 
 ## Kullanılan teknolojiler
 
 - HTML5 (semantik etiketler)
-- CSS3 (Flexbox, Grid, medya sorguları ile mobil uyum)
-- JavaScript (DOM, tıklama olayları, if/else; form doğrulama ve localStorage ile ilan ekleme/silme/güncelleme ileriki haftalarda eklenecek)
+- CSS3 (Flexbox, Grid, CSS değişkenleri, medya sorguları)
+- JavaScript (DOM, tıklama olayları, if/else)
 
 ## Haftalık değişiklikler
 
-- **Hafta 3:** İlan tablosunda satır üzerine gelince renk değişimi (`tbody tr:hover`), tabloya 3 yeni örnek ilan, telefon görünümünde (600px altı) daha küçük tablo yazısı ve "yana kaydırın" ipucu, form etiketlerinin kalın yapılması, kartlarda hover gölgesi, telefonda tam genişlik gönder düğmesi.
-- **Hafta 4-5:** JavaScript'e giriş. Karanlık mod düğmesi (tüm sayfalar, `body.karanlik` sınıfı ve CSS değişkenleri), ilanlar sayfasında favori düğmesi, ilan ver sayfasında kişi sayacı, hakkımızda sayfasında göster/gizle bölümü. Telefonda tam genişlik düğme kuralı sadece form düğmelerine daraltıldı.
+- **Hafta 3:** Tabloda satır hover rengi, 3 yeni örnek ilan, telefonda küçük tablo yazısı ve kaydırma ipucu, form etiketleri kalın.
+- **Hafta 4-5:** JavaScript'e giriş. Karanlık mod, favori düğmesi, kişi sayacı, göster/gizle bölümü.
+- **Hafta 6:** Günün ilanına başvur düğmesi, kazanç hesaplama, kişi sayacına 1-10 sınırı ve uyarı mesajı, ilan tarihleri güncellendi.
