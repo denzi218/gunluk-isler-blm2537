@@ -35,7 +35,16 @@
       <p id="kisiUyari"></p>
     </section>
 
-    <form id="ilanFormu">
+    <section class="sayac-kutu">
+      <h3>Tahmini bütçe</h3>
+      <p>Günlük 800 TL üzerinden hesaplanır. Kaç gün çalışacaklar?</p>
+      <button id="calismaAzalt">−</button>
+      <span id="calismaGunu">1</span> gün
+      <button id="calismaArtir">+</button>
+      <p>Tahmini bütçe: <strong id="butce">800 TL</strong></p>
+    </section>
+
+    <form id="ilanFormu" novalidate>
       <p>
         <label for="baslik">İş başlığı</label><br>
         <input type="text" id="baslik" name="baslik" placeholder="Örn. Nakliye Elemanı" required>
@@ -78,6 +87,8 @@
         <input type="email" id="eposta" name="eposta" required>
       </p>
       <button type="submit">İlanı Yayınla</button>
+      <p id="formHata"></p>
+      <p id="formBasari"></p>
     </form>
   </main>
 

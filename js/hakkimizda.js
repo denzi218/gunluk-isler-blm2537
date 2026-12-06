@@ -1,4 +1,3 @@
-// Nasıl çalışır bölümünü göster / gizle
 const devamDugmesi = document.querySelector("#devamDugmesi");
 const devami = document.querySelector("#devami");
 

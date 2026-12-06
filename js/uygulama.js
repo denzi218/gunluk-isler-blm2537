@@ -1,4 +1,3 @@
-// Karanlık mod düğmesi (her sayfada aynı)
 const temaDugmesi = document.querySelector("#tema");
 
 temaDugmesi.addEventListener("click", function () {

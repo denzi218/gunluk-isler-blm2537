@@ -1,4 +1,3 @@
-// Günün ilanı için favori düğmesi
 let favori = 12;
 let favorilendi = false;
 
@@ -18,28 +17,32 @@ favoriDugmesi.addEventListener("click", function () {
     favoriYazisi.textContent = favori + " kişi favoriledi";
 });
 
-// Günün ilanına başvur düğmesi
 let basvuruldu = false;
+let kontenjan = 3;
 
 const ilanKutusu = document.querySelector("#gunun-ilani");
 const basvurDugmesi = document.querySelector("#basvur");
 const basvuruYazisi = document.querySelector("#basvuruDurumu");
+const kontenjanYazisi = document.querySelector("#kontenjan");
 
 basvurDugmesi.addEventListener("click", function () {
     if (basvuruldu === false) {
         basvuruldu = true;
+        kontenjan = kontenjan - 1;
+        kontenjanYazisi.textContent = kontenjan;
         ilanKutusu.classList.add("basvuruldu");
         basvurDugmesi.textContent = "Başvuruyu geri çek";
         basvuruYazisi.textContent = "Başvurunuz alındı.";
     } else {
         basvuruldu = false;
+        kontenjan = kontenjan + 1;
+        kontenjanYazisi.textContent = kontenjan;
         ilanKutusu.classList.remove("basvuruldu");
         basvurDugmesi.textContent = "Başvur";
         basvuruYazisi.textContent = "Henüz başvurmadınız.";
     }
 });
 
-// Kazanç hesaplama (günlük ücret x gün sayısı)
 const gunlukUcret = 800;
 let gun = 1;
 
@@ -62,4 +65,37 @@ gunAzalt.addEventListener("click", function () {
         gunYazisi.textContent = gun;
         toplamYazisi.textContent = gun * gunlukUcret + " TL";
     }
+});
+
+const tablo = document.querySelector("tbody");
+const temizleDugmesi = document.querySelector("#temizle");
+const kayitliIlanlar = localStorage.getItem("ilanlar");
+
+if (kayitliIlanlar !== null) {
+    const ilanlar = JSON.parse(kayitliIlanlar);
+
+    for (let i = 0; i < ilanlar.length; i++) {
+        const ilan = ilanlar[i];
+        const satir = document.createElement("tr");
+        const hucreler = [
+            ilan.baslik + " (" + ilan.kisi + " kişi)",
+            ilan.kategori,
+            ilan.konum,
+            ilan.ucret + " TL/gün",
+            ilan.tarih
+        ];
+
+        for (let k = 0; k < hucreler.length; k++) {
+            const hucre = document.createElement("td");
+            hucre.textContent = hucreler[k];
+            satir.appendChild(hucre);
+        }
+
+        tablo.prepend(satir);
+    }
+}
+
+temizleDugmesi.addEventListener("click", function () {
+    localStorage.removeItem("ilanlar");
+    location.reload();
 });

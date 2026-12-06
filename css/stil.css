@@ -56,7 +56,6 @@ footer {
   font-size: 0.9rem;
 }
 
-/* ---------- Üst bölüm ve menü ---------- */
 header {
   display: flex;
   align-items: center;
@@ -97,7 +96,6 @@ nav a.aktif {
   color: white;
 }
 
-/* ---------- Ana sayfa kart düzeni (Grid) ---------- */
 main.kartlar {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -120,7 +118,6 @@ main.kartlar {
   margin-bottom: 6px;
 }
 
-/* ---------- Tablo ---------- */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -160,7 +157,6 @@ tbody tr:hover {
   font-size: 0.85rem;
 }
 
-/* ---------- Form ---------- */
 label {
   font-weight: bold;
 }
@@ -196,7 +192,6 @@ button:hover {
   background-color: var(--ana-renk);
 }
 
-/* ---------- Günün ilanı, sayaç, gizli bölüm ---------- */
 #gunun-ilani,
 .sayac-kutu {
   padding: 16px;
@@ -211,7 +206,8 @@ button:hover {
 }
 
 #kisi,
-#gun {
+#gun,
+#calismaGunu {
   display: inline-block;
   width: 40px;
   text-align: center;
@@ -228,12 +224,17 @@ button:hover {
   background-color: var(--acik-yesil);
 }
 
-#kisiUyari {
+#kisiUyari,
+#formHata {
   color: #b91c1c;
   font-size: 0.9rem;
 }
 
-/* ---------- Telefon görünümü ---------- */
+#formBasari {
+  color: #15803d;
+  font-size: 0.9rem;
+}
+
 @media (max-width: 600px) {
   header {
     flex-direction: column;
@@ -271,7 +272,6 @@ button:hover {
   }
 }
 
-/* ---------- Karanlık mod ---------- */
 body.karanlik {
   --zemin: #0f1f17;
   --metin: #e5e7eb;
@@ -304,6 +304,11 @@ body.karanlik textarea {
   color: var(--metin);
 }
 
-body.karanlik #kisiUyari {
+body.karanlik #kisiUyari,
+body.karanlik #formHata {
   color: #f87171;
+}
+
+body.karanlik #formBasari {
+  color: #4ade80;
 }

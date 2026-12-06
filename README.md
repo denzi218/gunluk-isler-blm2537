@@ -22,18 +22,19 @@ Sunucu veya veritabanı gerekmez; HTML, CSS ve JavaScript ile çalışır.
 ## JavaScript dosyaları
 
 - `js/uygulama.js` — Karanlık mod düğmesi (5 sayfada ortak)
-- `js/ilanlar.js` — Günün ilanı: favori, başvur ve kazanç hesaplama
-- `js/ilan-ver.js` — "Kaç kişi aranıyor?" sayacı (1 ile 10 arası, uyarı mesajlı)
+- `js/ilanlar.js` — Günün ilanı: favori, başvur, kalan kontenjan, kazanç hesaplama; localStorage'daki ilanları tabloya ekleme ve silme
+- `js/ilan-ver.js` — "Kaç kişi aranıyor?" sayacı (1 ile 10 arası, uyarı mesajlı), tahmini bütçe hesaplama, form doğrulama ve localStorage ile ilan kaydetme
 - `js/hakkimizda.js` — "Nasıl çalışır?" bölümünü göster / gizle
 
 ## Kullanılan teknolojiler
 
 - HTML5 (semantik etiketler)
 - CSS3 (Flexbox, Grid, CSS değişkenleri, medya sorguları)
-- JavaScript (DOM, tıklama olayları, if/else)
+- JavaScript (DOM, olaylar, if/else, form doğrulama, localStorage)
 
 ## Haftalık değişiklikler
 
 - **Hafta 3:** Tabloda satır hover rengi, 3 yeni örnek ilan, telefonda küçük tablo yazısı ve kaydırma ipucu, form etiketleri kalın.
 - **Hafta 4-5:** JavaScript'e giriş. Karanlık mod, favori düğmesi, kişi sayacı, göster/gizle bölümü.
 - **Hafta 6:** Günün ilanına başvur düğmesi, kazanç hesaplama, kişi sayacına 1-10 sınırı ve uyarı mesajı, ilan tarihleri güncellendi.
+- **Hafta 7:** İlan-ver formuna JavaScript ile doğrulama (başlık, konum, ücret, tarih, e-posta) ve localStorage ile ilan kaydetme. Kaydedilen ilanlar ilanlar tablosunda listeleniyor, "Eklenen ilanları sil" düğmesiyle temizlenebiliyor. Günün ilanına kalan kontenjan, ilan-ver sayfasına tahmini bütçe hesabı eklendi. Kodlardaki yorum satırları kaldırıldı.
